@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+@import "tailwindcss";
+
+body {
+    font-family: 'Manrope', sans-serif;
+    background-color: #141414;
+    color: #FFFFFF;
+}
+
+.custom-swiper-pagination .swiper-pagination-bullet {
+    background-color: #333333;
+    opacity: 0.5;
+    width: 16.33px;
+    height: 4px;
+    border-radius: 0 !important;
+    transition: opacity 0.3s ease;
+    cursor: pointer !important;
+}
+
+.custom-swiper-pagination .swiper-pagination-bullet-active {
+    opacity: 1;
+    background-color: #E50000;
+    width: 23px;
+    cursor: pointer !important;
+}
+
+.background-custom {
+    background-color: #0F0F0F;
+    background-image: linear-gradient(to top right,
+            rgba(229, 0, 0, 0) 70%,
+            rgba(229, 0, 0, 0.15) 100%);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.border-gradiente {
+    border-bottom: 1px solid transparent;
+    border-image: linear-gradient(to right,
+            rgba(229, 0, 0, 0) 0%,
+            rgba(229, 0, 0, 1) 17%,
+            rgba(229, 0, 0, 0) 100%) 1;
+}
+
+@media (min-width: 1536px) and (max-width: 1600px) {
+    .text-carousel {
+        font-size: 14px !important;
+    }
+}
+
+.phone-wrapper {
+    display: flex;
+    border-radius: 8px;
+    gap: 0.5rem;
+}
+
+.phone-wrapper .PhoneInputCountry {
+    display: flex;
+    align-items: center;
+    background-color: #141414;
+    border: 1px solid #262626;
+    padding: 1.3rem 1rem;
+    border-radius: 8px;
+    gap: 7px;
+}
+
+.phone-wrapper .PhoneInputCountrySelect {
+    background-color: #141414;
+    border: none;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.phone-wrapper .PhoneInputInput {
+    flex: 1;
+    background-color: #141414;
+    border: 1px solid #262626;
+    border-radius: 0.5rem;
+    color: white;
+    font-size: 1rem;
+    outline: none;
+    padding: 1.3rem;
+}
+
+:root {
+    --PhoneInput-color--focus: inherit !important;
+    --PhoneInputCountrySelectArrow-color--focus: white !important;
+    --PhoneInputCountryFlag-borderColor--focus: inherit !important;
+}
+
+.PhoneInputCountryIcon {
+    width: 40px !important;
+    height: 26px !important;
+}
+
+.PhoneInputCountrySelectArrow {
+    width: 12px !important;
+    height: 12px !important;
+    border-right: 2px solid #999999 !important;
+    border-bottom: 2px solid #999999 !important;
+}
+
+.img-carousel {
+    width: 102px !important;
+    height: 109px !important;
+}
+
+.swiper-pagination-bullets.swiper-pagination-horizontal {
+    width: auto !important;
+}
+
+@media (min-width: 1281px) and (max-width: 1650px) {
+    .paddingX {
+        padding-left: 5rem !important;
+        padding-right: 5rem !important;
+    }
+
+    .paddingContainer {
+        padding: 30px 12px !important;
+    }
+
+    .paddingCarousel {
+        padding: 10px !important;
+    }
+}

@@ -1,0 +1,112 @@
+export const comparePlans = [
+    {
+        id: '01',
+        features: 'Price',
+        basic: '$9.99/Month',
+        standard: '$12.99/Month',
+        premium: '$14.99/Month',
+    },
+    {
+        id: '02',
+        features: 'Content',
+        basic: 'Access to a wide selection of movies and shows, including some new releases.',
+        standard: 'Access to a wider selection of movies and shows, including most new releases and exclusive content',
+        premium: 'Access to a widest selection of movies and shows, including all new releases and Offline Viewing',
+    },
+    {
+        id: '03',
+        features: 'Devices',
+        basic: 'Watch on one device simultaneously',
+        standard: 'Watch on Two device simultaneously',
+        premium: 'Watch on Four device simultaneously',
+    },
+    {
+        id: '04',
+        features: 'Free Trail',
+        basic: '7 Days',
+        standard: '7 Days',
+        premium: '7 Days',
+    },
+    {
+        id: '05',
+        features: 'Cancel Anytime',
+        basic: 'Yes',
+        standard: 'Yes',
+        premium: 'Yes',
+    },
+    {
+        id: '06',
+        features: 'HDR',
+        basic: 'No',
+        standard: 'Yes',
+        premium: 'Yes',
+    },
+    {
+        id: '07',
+        features: 'Dolby Atmos',
+        basic: 'No',
+        standard: 'Yes',
+        premium: 'Yes',
+    },
+    {
+        id: '08',
+        features: 'Ad - Free',
+        basic: 'No',
+        standard: 'Yes',
+        premium: 'Yes',
+    },
+    {
+        id: '09',
+        features: 'Offline Viewing',
+        basic: 'No',
+        standard: 'Yes, for select titles.',
+        premium: 'Yes, for all titles.',
+    },
+    {
+        id: '10',
+        features: 'Family Sharing',
+        basic: 'No',
+        standard: 'Yes, up to 5 family members.',
+        premium: 'Yes, up to 6 family members.',
+    }
+];
+
+export const separatedPlans = {
+    basic: {
+      price: comparePlans[0].basic,
+      content: comparePlans[1].basic,
+      devices: comparePlans[2].basic,
+      trial: comparePlans[3].basic,
+      cancelAnytime: comparePlans[4].basic,
+      hdr: comparePlans[5].basic,
+      dolbyAtmos: comparePlans[6].basic,
+      adFree: comparePlans[7].basic,
+      offlineViewing: comparePlans[8].basic,
+      familySharing: comparePlans[9].basic,
+    },
+    standard: {
+      price: comparePlans[0].standard,
+      content: comparePlans[1].standard,
+      devices: comparePlans[2].standard,
+      trial: comparePlans[3].standard,
+      cancelAnytime: comparePlans[4].standard,
+      hdr: comparePlans[5].standard,
+      dolbyAtmos: comparePlans[6].standard,
+      adFree: comparePlans[7].standard,
+      offlineViewing: comparePlans[8].standard,
+      familySharing: comparePlans[9].standard,
+    },
+    premium: {
+      price: comparePlans[0].premium,
+      content: comparePlans[1].premium,
+      devices: comparePlans[2].premium,
+      trial: comparePlans[3].premium,
+      cancelAnytime: comparePlans[4].premium,
+      hdr: comparePlans[5].premium,
+      dolbyAtmos: comparePlans[6].premium,
+      adFree: comparePlans[7].premium,
+      offlineViewing: comparePlans[8].premium,
+      familySharing: comparePlans[9].premium,
+    }
+  };
+
